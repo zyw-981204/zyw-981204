@@ -9,6 +9,5 @@ Full-stack software engineer (**React / TypeScript / Node.js**) building **strea
 - **[clip](https://github.com/zyw-981204/clip)** — Lightweight macOS menu-bar clipboard manager (Swift 6 / SwiftUI / SQLite) with privacy filters and client-side E2E encrypted sync.
 
 **Selected Open-Source Contributions**
-- **[stablyai/orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Azyw-981204+is%3Amerged)** *(8 merged PRs)* — Fixes across desktop editor hover parsing, Markdown link/glob handling, worktree naming, and mobile diff/preview flows.
+- **[stablyai/orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Azyw-981204+is%3Amerged)** *(9 merged PRs)* — Fixes across desktop editor hover parsing, GitHub PR search queries, Markdown link/glob handling, worktree naming, and mobile diff/preview flows.
 - **[arco-design/arco-design#756](https://github.com/arco-design/arco-design/pull/756)** *(merged)* — Optimized `getRowsFromKeys` from O(n²) to O(n).
-- Open upstream PRs in **[better-auth/better-auth#13526](https://github.com/better-auth/better-auth/pull/13526)**, **[stablyai/orca](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Azyw-981204+is%3Aopen)**, and **[hoppscotch/hoppscotch#6081](https://github.com/hoppscotch/hoppscotch/pull/6081)**.
